@@ -130,7 +130,7 @@ export const DATA = {
       title: "dakun",
       href: "https://hiteshrohira.github.io/dakun/",
       description:
-        "A 346 KiB Rust CLI that replaces the throwaway scripts AI agents keep writing: screenshots, ports, image diffs, media probes, and saved scripts they can rerun by name. 61 JSON-first commands with a 2.1 ms launch, on macOS, Linux and Windows.",
+        "A 346 KiB Rust CLI that replaces the throwaway scripts AI agents keep writing: screenshots, ports, image diffs, media probes, and saved scripts they can rerun by name. 61 JSON-first commands with a 1.9 ms launch, on macOS, Linux and Windows.",
       technologies: ["Rust"],
       image: "/projects/dakun.png",
       links: [
@@ -255,4 +255,4 @@ export const DATA = {
   ],
 } as const;
 
-export const FEATURED_PROJECTS = ["ReVLC", "Loadside", "Mirage", "Mettro"] as const;
+export const FEATURED_PROJECTS = ["ReVLC", "Loadside", "dakun", "Mettro"] as const;
