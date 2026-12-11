@@ -127,6 +127,24 @@ export const DATA = {
       ],
     },
     {
+      title: "dakun",
+      href: "https://hiteshrohira.github.io/dakun/",
+      description:
+        "A 346 KiB Rust CLI that replaces the throwaway scripts AI agents keep writing: screenshots, ports, image diffs, media probes, and saved scripts they can rerun by name. 61 JSON-first commands with a 2.1 ms launch, on macOS, Linux and Windows.",
+      technologies: ["Rust"],
+      image: "/projects/dakun.png",
+      links: [
+        {
+          type: "Website",
+          href: "https://hiteshrohira.github.io/dakun/",
+        },
+        {
+          type: "Source",
+          href: "https://github.com/HiteshRohira/dakun",
+        },
+      ],
+    },
+    {
       title: "Loadside",
       href: "https://github.com/HiteshRohira/loadside",
       description:
