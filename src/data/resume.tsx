@@ -127,6 +127,20 @@ export const DATA = {
       ],
     },
     {
+      title: "Outpost",
+      href: "https://github.com/HiteshRohira/outpost",
+      description:
+        "A calm iOS chess tutor: short visual lessons, Socratic guided puzzles and spaced review across 22 units, plus on-device Stockfish review that turns mistakes from your chess.com games into personal puzzles.",
+      technologies: ["Swift", "SwiftUI", "Stockfish"],
+      image: "/projects/outpost.png",
+      links: [
+        {
+          type: "Source",
+          href: "https://github.com/HiteshRohira/outpost",
+        },
+      ],
+    },
+    {
       title: "dakun",
       href: "https://hiteshrohira.github.io/dakun/",
       description:
