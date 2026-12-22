@@ -7,7 +7,6 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "test:listening": "node --test tests/listening.test.cjs",
     "usage:update": "node scripts/update-ai-usage.mjs"
   },
   "dependencies": {
@@ -17,7 +16,6 @@
     "@radix-ui/react-slot": "^1.0.2",
     "@radix-ui/react-tooltip": "^1.0.7",
     "@types/mdx": "^2.0.13",
-    "@vercel/blob": "^2.8.0",
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.1.1",
     "framer-motion": "^11.2.10",
