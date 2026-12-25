@@ -1,203 +1,237 @@
 {
-  "updatedAt": "2026-11-09T21:16:17.511Z",
-  "source": "T3 Code usage scan (Codex, Claude Code) + OpenCode local store",
-  "from": "2026-10-12",
-  "to": "2026-11-10",
-  "totalTokens": 4369101305,
-  "totalSessions": 271,
+  "updatedAt": "2026-12-25T22:14:02.971Z",
+  "source": "T3 Code usage summary",
+  "from": "2026-11-27",
+  "to": "2026-12-26",
+  "totalTokens": 5142173626,
+  "totalSessions": 473,
   "providers": {
-    "codex": {
-      "tokens": 1959319756,
-      "sessions": 155
-    },
     "claude": {
-      "tokens": 2252576354,
-      "sessions": 76
+      "tokens": 3695502112,
+      "sessions": 227
+    },
+    "antigravity": {
+      "tokens": 1429714943,
+      "sessions": 243
+    },
+    "codex": {
+      "tokens": 0,
+      "sessions": 0
     },
     "opencode": {
-      "tokens": 157205195,
-      "sessions": 40
+      "tokens": 16956571,
+      "sessions": 3
     }
   },
   "days": [
     {
-      "date": "2026-10-12",
-      "codex": 5564822,
-      "claude": 19837503,
-      "opencode": 0
-    },
-    {
-      "date": "2026-10-13",
-      "codex": 115772486,
-      "claude": 164927358,
-      "opencode": 0
-    },
-    {
-      "date": "2026-10-14",
+      "date": "2026-11-27",
+      "claude": 178331282,
+      "antigravity": 68883773,
       "codex": 0,
-      "claude": 34365839,
       "opencode": 0
     },
     {
-      "date": "2026-10-15",
-      "codex": 13756485,
-      "claude": 36493831,
-      "opencode": 0
-    },
-    {
-      "date": "2026-10-16",
-      "codex": 29157371,
-      "claude": 59978182,
-      "opencode": 0
-    },
-    {
-      "date": "2026-10-17",
-      "codex": 42578113,
-      "claude": 106290414,
-      "opencode": 0
-    },
-    {
-      "date": "2026-10-18",
-      "codex": 31928800,
+      "date": "2026-11-28",
       "claude": 0,
-      "opencode": 0
-    },
-    {
-      "date": "2026-10-19",
-      "codex": 151108175,
-      "claude": 0,
-      "opencode": 0
-    },
-    {
-      "date": "2026-10-20",
+      "antigravity": 0,
       "codex": 0,
+      "opencode": 0
+    },
+    {
+      "date": "2026-11-29",
       "claude": 0,
-      "opencode": 0
-    },
-    {
-      "date": "2026-10-21",
-      "codex": 35996487,
-      "claude": 35604187,
-      "opencode": 0
-    },
-    {
-      "date": "2026-10-22",
-      "codex": 158132975,
-      "claude": 179910567,
-      "opencode": 11703211
-    },
-    {
-      "date": "2026-10-23",
-      "codex": 184756082,
-      "claude": 168162460,
-      "opencode": 42307881
-    },
-    {
-      "date": "2026-10-24",
-      "codex": 170490551,
-      "claude": 154982709,
-      "opencode": 4953188
-    },
-    {
-      "date": "2026-10-25",
-      "codex": 164233283,
-      "claude": 167025832,
-      "opencode": 0
-    },
-    {
-      "date": "2026-10-26",
-      "codex": 59299645,
-      "claude": 13183936,
-      "opencode": 13761511
-    },
-    {
-      "date": "2026-10-27",
-      "codex": 159327647,
-      "claude": 167266776,
-      "opencode": 23154761
-    },
-    {
-      "date": "2026-10-28",
-      "codex": 131270217,
-      "claude": 195974101,
-      "opencode": 14053983
-    },
-    {
-      "date": "2026-10-29",
-      "codex": 190145598,
-      "claude": 119725390,
-      "opencode": 15246662
-    },
-    {
-      "date": "2026-10-30",
-      "codex": 64354242,
-      "claude": 95069421,
-      "opencode": 2529114
-    },
-    {
-      "date": "2026-10-31",
-      "codex": 80220133,
-      "claude": 16378006,
-      "opencode": 3651422
-    },
-    {
-      "date": "2026-11-01",
+      "antigravity": 0,
       "codex": 0,
-      "claude": 4352065,
       "opencode": 0
     },
     {
-      "date": "2026-11-02",
-      "codex": 5477225,
-      "claude": 8983288,
-      "opencode": 9574739
-    },
-    {
-      "date": "2026-11-03",
-      "codex": 36875896,
-      "claude": 17957095,
+      "date": "2026-11-30",
+      "claude": 0,
+      "antigravity": 0,
+      "codex": 0,
       "opencode": 0
     },
     {
-      "date": "2026-11-04",
-      "codex": 3520787,
-      "claude": 761562,
+      "date": "2026-12-01",
+      "claude": 337805655,
+      "antigravity": 9654220,
+      "codex": 0,
       "opencode": 0
     },
     {
-      "date": "2026-11-05",
-      "codex": 16737479,
-      "claude": 27334565,
+      "date": "2026-12-02",
+      "claude": 49198418,
+      "antigravity": 10155086,
+      "codex": 0,
       "opencode": 0
     },
     {
-      "date": "2026-11-06",
-      "codex": 3051801,
-      "claude": 80484901,
+      "date": "2026-12-03",
+      "claude": 108423181,
+      "antigravity": 6430642,
+      "codex": 0,
       "opencode": 0
     },
     {
-      "date": "2026-11-07",
-      "codex": 51100373,
-      "claude": 284628395,
-      "opencode": 16268723
-    },
-    {
-      "date": "2026-11-08",
-      "codex": 46868979,
-      "claude": 80120601,
+      "date": "2026-12-04",
+      "claude": 245447005,
+      "antigravity": 280522356,
+      "codex": 0,
       "opencode": 0
     },
     {
-      "date": "2026-11-09",
-      "codex": 205021,
-      "claude": 130546,
+      "date": "2026-12-05",
+      "claude": 391261243,
+      "antigravity": 49966242,
+      "codex": 0,
+      "opencode": 7290779
+    },
+    {
+      "date": "2026-12-06",
+      "claude": 93591967,
+      "antigravity": 2631893,
+      "codex": 0,
       "opencode": 0
     },
     {
-      "date": "2026-11-10",
-      "codex": 7389083,
-      "claude": 12646824,
+      "date": "2026-12-07",
+      "claude": 0,
+      "antigravity": 0,
+      "codex": 0,
+      "opencode": 0
+    },
+    {
+      "date": "2026-12-08",
+      "claude": 191828459,
+      "antigravity": 66341682,
+      "codex": 0,
+      "opencode": 0
+    },
+    {
+      "date": "2026-12-09",
+      "claude": 17757457,
+      "antigravity": 53666658,
+      "codex": 0,
+      "opencode": 0
+    },
+    {
+      "date": "2026-12-10",
+      "claude": 41019999,
+      "antigravity": 50543159,
+      "codex": 0,
+      "opencode": 0
+    },
+    {
+      "date": "2026-12-11",
+      "claude": 196276874,
+      "antigravity": 168548627,
+      "codex": 0,
+      "opencode": 0
+    },
+    {
+      "date": "2026-12-12",
+      "claude": 60121444,
+      "antigravity": 0,
+      "codex": 0,
+      "opencode": 0
+    },
+    {
+      "date": "2026-12-13",
+      "claude": 0,
+      "antigravity": 134417718,
+      "codex": 0,
+      "opencode": 0
+    },
+    {
+      "date": "2026-12-14",
+      "claude": 0,
+      "antigravity": 33778306,
+      "codex": 0,
+      "opencode": 0
+    },
+    {
+      "date": "2026-12-15",
+      "claude": 0,
+      "antigravity": 33513104,
+      "codex": 0,
+      "opencode": 0
+    },
+    {
+      "date": "2026-12-16",
+      "claude": 39687568,
+      "antigravity": 11794013,
+      "codex": 0,
+      "opencode": 0
+    },
+    {
+      "date": "2026-12-17",
+      "claude": 5093626,
+      "antigravity": 55916035,
+      "codex": 0,
+      "opencode": 9665792
+    },
+    {
+      "date": "2026-12-18",
+      "claude": 277497954,
+      "antigravity": 27890878,
+      "codex": 0,
+      "opencode": 0
+    },
+    {
+      "date": "2026-12-19",
+      "claude": 19762719,
+      "antigravity": 19726978,
+      "codex": 0,
+      "opencode": 0
+    },
+    {
+      "date": "2026-12-20",
+      "claude": 13569452,
+      "antigravity": 18213053,
+      "codex": 0,
+      "opencode": 0
+    },
+    {
+      "date": "2026-12-21",
+      "claude": 253682,
+      "antigravity": 626254,
+      "codex": 0,
+      "opencode": 0
+    },
+    {
+      "date": "2026-12-22",
+      "claude": 318372039,
+      "antigravity": 37572001,
+      "codex": 0,
+      "opencode": 0
+    },
+    {
+      "date": "2026-12-23",
+      "claude": 211482784,
+      "antigravity": 48398128,
+      "codex": 0,
+      "opencode": 0
+    },
+    {
+      "date": "2026-12-24",
+      "claude": 216260811,
+      "antigravity": 42754495,
+      "codex": 0,
+      "opencode": 0
+    },
+    {
+      "date": "2026-12-25",
+      "claude": 668393286,
+      "antigravity": 159723424,
+      "codex": 0,
+      "opencode": 0
+    },
+    {
+      "date": "2026-12-26",
+      "claude": 14065207,
+      "antigravity": 38046218,
+      "codex": 0,
       "opencode": 0
     }
   ]

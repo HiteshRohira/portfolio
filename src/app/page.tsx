@@ -49,7 +49,7 @@ export default function Page() {
                 Tokens, day by day
               </h2>
               <p className="mt-1 text-sm text-muted-foreground">
-                A live-ish footprint of the tokens I burn across Codex, Claude Code and OpenCode.
+                A live-ish footprint of the tokens I burn across Claude Code, Antigravity and OpenCode.
               </p>
             </div>
           </div>

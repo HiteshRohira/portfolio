@@ -10,8 +10,7 @@ import {
 import usage from "@/data/ai-usage.json";
 import { Area, AreaChart, CartesianGrid, XAxis, YAxis } from "recharts";
 
-const PROVIDERS = ["claude", "codex", "opencode"] as const;
-type Provider = (typeof PROVIDERS)[number];
+type Provider = keyof typeof usage.providers;
 
 const chartConfig = {
   codex: {
@@ -21,6 +20,10 @@ const chartConfig = {
   claude: {
     label: "Claude Code",
     color: "hsl(15 63% 60%)",
+  },
+  antigravity: {
+    label: "Antigravity",
+    color: "hsl(252 45% 66%)",
   },
   opencode: {
     label: "OpenCode",
@@ -48,9 +51,13 @@ const chartData = usage.days.map((day) => ({
   label: shortDate.format(asDate(day.date)),
 }));
 
-// Largest share first, like T3 Code's usage view.
-const legend = [...PROVIDERS].sort(
-  (a, b) => usage.providers[b].tokens - usage.providers[a].tokens,
+// Providers used in this window, largest share first, like T3 Code's usage view.
+const legend = (Object.keys(usage.providers) as Provider[])
+  .filter((provider) => usage.providers[provider].tokens > 0)
+  .sort((a, b) => usage.providers[b].tokens - usage.providers[a].tokens);
+
+const providerNames = new Intl.ListFormat("en").format(
+  legend.map((provider) => chartConfig[provider].label),
 );
 
 function share(provider: Provider) {
@@ -101,7 +108,7 @@ export function AiUsageChart() {
           config={chartConfig}
           className="h-[240px] w-full aspect-auto"
           role="img"
-          aria-label="Area chart of daily tokens processed with Codex, Claude Code and OpenCode over the last 30 days"
+          aria-label={`Area chart of daily tokens processed with ${providerNames} over the last 30 days`}
         >
           <AreaChart
             accessibilityLayer
@@ -109,7 +116,7 @@ export function AiUsageChart() {
             margin={{ left: 4, right: 12, top: 8, bottom: 0 }}
           >
             <defs>
-              {PROVIDERS.map((provider) => (
+              {legend.map((provider) => (
                 <linearGradient
                   key={provider}
                   id={`fill-${provider}`}
