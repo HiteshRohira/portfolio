@@ -112,7 +112,7 @@ export const DATA = {
       title: "ReVLC",
       href: "https://revlc.vercel.app",
       description:
-        "A modern, lightweight media player built on libVLC, working toward full VLC feature parity with a cleaner, faster UI. Alpha builds available.",
+        "A modern, lightweight media player built on libVLC, with a cleaner, faster UI. Stable on macOS and Windows, with experimental Linux builds available.",
       technologies: ["Rust", "Tauri", "Svelte"],
       image: "/projects/revlc.png",
       links: [
