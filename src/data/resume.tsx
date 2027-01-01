@@ -3,8 +3,8 @@ import { Icons } from "@/components/icons";
 export const DATA = {
   name: "Hitesh Rohira",
   initials: "HR",
-  url: "https://www.linkedin.com/in/hiteshrohira/",
-  description: "A web developer and a problem solver :)",
+  url: "https://hiteshrohira.vercel.app",
+  description: "A software engineer and a problem solver :)",
   summary: `Since graduating in 2021, I’ve been working as a software developer focusing on React, TypeScript, Python & Django.
   \n Over the past 4.5 years, I’ve had the opportunity to help launch two products, one of them as a project lead.
   \n I love crafting intuitive and engaging user experiences and enjoy working in fast-paced environments where I can learn, grow, and make an impact.`,
