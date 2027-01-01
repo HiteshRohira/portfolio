@@ -41,21 +41,6 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <section id="ai-usage" aria-labelledby="ai-usage-title">
-        <BlurFade delay={BLUR_FADE_DELAY * 2}>
-          <div className="mb-4 flex items-end justify-between gap-4">
-            <div>
-              <h2 id="ai-usage-title" className="text-xl font-bold">
-                Tokens, day by day
-              </h2>
-              <p className="mt-1 text-sm text-muted-foreground">
-                A live-ish footprint of the tokens I burn across Claude Code, Antigravity and OpenCode.
-              </p>
-            </div>
-          </div>
-          <AiUsageChart />
-        </BlurFade>
-      </section>
       {/*<section id="about">
         <BlurFade delay={BLUR_FADE_DELAY * 3}>
           <h2 className="text-xl font-bold">About</h2>
@@ -109,6 +94,21 @@ export default function Page() {
             ))}
           </div>
         </div>
+      </section>
+      <section id="ai-usage" aria-labelledby="ai-usage-title">
+        <BlurFade delay={BLUR_FADE_DELAY * 11}>
+          <div className="mb-4 flex items-end justify-between gap-4">
+            <div>
+              <h2 id="ai-usage-title" className="text-xl font-bold">
+                Tokens, day by day
+              </h2>
+              <p className="mt-1 text-sm text-muted-foreground">
+                A live-ish footprint of the tokens I burn across Claude Code, Antigravity and OpenCode.
+              </p>
+            </div>
+          </div>
+          <AiUsageChart />
+        </BlurFade>
       </section>
       <section id="tools" aria-labelledby="tools-title">
         <BlurFade delay={BLUR_FADE_DELAY * 11}>
